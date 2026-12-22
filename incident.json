@@ -1,10 +1,9 @@
 {
   "reference": "gateway",
-    "messages": [
-        ["probe", "gateway", "search", 100, 94, 2, 4],
-            ["sync", "search", "index", 120, 137, 4, 6],
-                ["query", "gateway", "index", 200, 241, 0, 90],
-                    ["reply", "index", "gateway", 250, 255, 0, 30]
-                      ]
-                      }
-                      
+  "messages": [
+    ["probe", "gateway", "search", 100, 94, 2, 4],
+    ["sync", "search", "index", 120, 137, 4, 6],
+    ["query", "gateway", "index", 200, 241, 0, 90],
+    ["reply", "index", "gateway", 250, 255, 0, 30]
+  ]
+}
